@@ -20,8 +20,6 @@ The University of Business and Science offers affordable MBBS education in Uzbek
     is gaining attention among international medical aspirants.
   </p>
 
-  <h2>Why Choose University of Business and Science?</h2>
-
   <p>
     The university follows international academic standards and focuses on practical, student-centric learning.
     With English-medium instruction and modern infrastructure, the institution provides an ideal environment for medical studies.
