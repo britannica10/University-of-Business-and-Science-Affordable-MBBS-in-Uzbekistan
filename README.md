@@ -13,7 +13,7 @@ The University of Business and Science offers affordable MBBS education in Uzbek
   <p>
     Studying MBBS abroad has become a practical solution for students who want quality medical education without excessive tuition fees.
     Uzbekistan is emerging as a preferred destination, and the 
-    <a href="https://www.tutelagestudy.com/medical-universities/university-of-business-and-science/" target="_blank">
+    
       University of Business and Science
     </a>
     is gaining attention among international medical aspirants.
@@ -40,7 +40,7 @@ The University of Business and Science offers affordable MBBS education in Uzbek
 
   <p>
     These benefits make studying medicine at the 
-    <a href="https://www.tutelagestudy.com/medical-universities/university-of-business-and-science/" target="_blank">
+
       University of Business and Science in Uzbekistan
     </a>
     a smart choice for students seeking long-term medical careers.
