@@ -4,7 +4,6 @@ The University of Business and Science offers affordable MBBS education in Uzbek
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>University of Business and Science – MBBS Abroad Opportunity</title>
   <meta name="description" content="Explore why University of Business and Science is becoming a popular choice for students planning to study MBBS abroad in Uzbekistan.">
 </head>
 <body>
